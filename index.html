@@ -1,0 +1,134 @@
+# Query: 
+# ContextLines: 1
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TEAM-25</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Montserrat', sans-serif;
+      background: url('https://upload.wikimedia.org/wikipedia/commons/0/00/Flag_of_Palestine.svg') no-repeat center center/cover;
+      overflow: hidden;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(255,255,255,0.2);
+      backdrop-filter: blur(20px) saturate(180%) contrast(120%);
+      z-index: 0;
+    }
+
+    .flying-flag {
+      position: absolute;
+      top: 20px;
+      width: 120px;
+      animation: wave 2s infinite ease-in-out;
+      z-index: 2;
+    }
+
+    @keyframes wave {
+      0% { transform: rotate(0deg) translateX(0px); }
+      25% { transform: rotate(3deg) translateX(3px); }
+      50% { transform: rotate(0deg) translateX(0px); }
+      75% { transform: rotate(-3deg) translateX(-3px); }
+      100% { transform: rotate(0deg) translateX(0px); }
+    }
+
+    .card {
+      position: relative;
+      z-index: 1;
+      background: rgba(255, 255, 255, 0.25);
+      border-radius: 20px;
+      padding: 40px;
+      text-align: center;
+      backdrop-filter: blur(15px) saturate(180%);
+      -webkit-backdrop-filter: blur(15px) saturate(180%);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      max-width: 600px;
+    }
+
+    h1 {
+      font-size: 3.5rem;
+      font-weight: 700;
+      color: #000;
+      margin: 0 0 20px;
+    }
+
+    p {
+      font-size: 1.2rem;
+      margin: 20px 0;
+      color: #111;
+    }
+
+    a.button {
+      display: inline-block;
+      margin: 15px 0;
+      padding: 12px 30px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #007aff, #00c6ff);
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+      box-shadow: 0 4px 12px rgba(0, 122, 255, 0.4);
+      transition: all 0.3s ease;
+    }
+
+    a.button:hover {
+      background: linear-gradient(135deg, #0051a8, #0090cc);
+      box-shadow: 0 6px 18px rgba(0, 122, 255, 0.6);
+    }
+
+    .socials {
+      margin-top: 20px;
+    }
+
+    .socials a {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px 20px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af, #515bd4);
+      color: white;
+      font-weight: bold;
+      font-size: 1rem;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(221, 42, 123, 0.4);
+      transition: all 0.3s ease;
+    }
+
+    .socials a:hover {
+      box-shadow: 0 6px 18px rgba(221, 42, 123, 0.6);
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay"></div>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/00/Flag_of_Palestine.svg" alt="Palestine Flag" class="flying-flag">
+
+  <div class="card">
+    <h1>TEAM-25</h1>
+    <p>We are Team-25. Stay with us and be part of our journey.<br>Join our Telegram community today!</p>
+    <a href="https://t.me/+2k0dhBhqK-k5NGRl" target="_blank" class="button">Join Telegram</a>
+
+    <div class="socials">
+      <a href="https://instagram.com/hehehasib" target="_blank">@hehehasib</a>
+      <a href="https://instagram.com/yeas1r_priv" target="_blank">@yeas1r_priv</a>
+    </div>
+  </div>
+</body>
+</html>
